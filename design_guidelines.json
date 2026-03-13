@@ -1,0 +1,144 @@
+{
+  "design_system": {
+    "name": "Squire Commander Dark Mode",
+    "theme": "dark",
+    "description": "A high-contrast, data-dense mobile dashboard inspired by Squire Commander. Features deep charcoal backgrounds, rounded cards, and electric blue accents.",
+    "framework": "react-native-expo",
+    "styling_engine": "nativewind",
+    "navigation": "expo-router",
+    "icons": "lucide-react-native"
+  },
+  "colors": {
+    "background": {
+      "primary": "#0D0D0D",
+      "secondary": "#1A1A1A",
+      "tertiary": "#2A2A2A",
+      "overlay": "rgba(0,0,0,0.8)"
+    },
+    "text": {
+      "primary": "#FFFFFF",
+      "secondary": "#A1A1AA",
+      "muted": "#52525B",
+      "inverse": "#000000"
+    },
+    "brand": {
+      "primary": "#0066FF",
+      "primary_hover": "#0052CC",
+      "accent": "#3B82F6",
+      "success": "#22C55E",
+      "warning": "#EAB308",
+      "error": "#EF4444"
+    },
+    "border": {
+      "default": "#27272A",
+      "active": "#0066FF"
+    }
+  },
+  "typography": {
+    "font_family": "System",
+    "weights": {
+      "regular": "400",
+      "medium": "500",
+      "semibold": "600",
+      "bold": "700",
+      "heavy": "900"
+    },
+    "sizes": {
+      "xs": 12,
+      "sm": 14,
+      "base": 16,
+      "lg": 18,
+      "xl": 20,
+      "2xl": 24,
+      "3xl": 30,
+      "4xl": 36
+    }
+  },
+  "components": {
+    "Card": {
+      "description": "Primary container for dashboard widgets.",
+      "implementation": "<View className='bg-[#1A1A1A] rounded-2xl p-4 border border-[#2A2A2A] shadow-sm mb-4' />",
+      "props": "children, className"
+    },
+    "Button": {
+      "description": "Primary action button.",
+      "implementation": "<TouchableOpacity className='bg-[#0066FF] rounded-xl py-4 px-6 items-center justify-center active:opacity-90' />",
+      "text_style": "text-white font-bold text-base"
+    },
+    "Input": {
+      "description": "Form input field.",
+      "implementation": "<TextInput className='bg-[#2A2A2A] text-white rounded-xl px-4 py-3 border border-[#3A3A3A] focus:border-[#0066FF] placeholder-gray-500' />"
+    },
+    "ScreenContainer": {
+      "description": "Safe area wrapper for all screens.",
+      "implementation": "<SafeAreaView className='flex-1 bg-[#0D0D0D] pt-4 px-4' />"
+    },
+    "Badge": {
+      "description": "Status indicator.",
+      "implementation": "<View className='bg-[#0066FF]/10 px-2 py-1 rounded-md border border-[#0066FF]/20'><Text className='text-[#0066FF] text-xs font-bold'>LABEL</Text></View>"
+    }
+  },
+  "layout_rules": {
+    "spacing": {
+      "container_padding": "px-4",
+      "section_gap": "gap-6",
+      "card_gap": "gap-4"
+    },
+    "structure": {
+      "bottom_nav": "Show on Dashboard, Reports, Analytics",
+      "header": "Custom header with bold title and profile icon",
+      "safe_area": "Respect notches and home indicators"
+    }
+  },
+  "assets": {
+    "images": [
+      {
+        "category": "profile",
+        "url": "https://images.pexels.com/photos/2076930/pexels-photo-2076930.jpeg",
+        "alt": "Barber Profile"
+      },
+      {
+        "category": "product_1",
+        "url": "https://images.unsplash.com/photo-1646376241249-f261e72c2029",
+        "alt": "Hair Clippers"
+      },
+      {
+        "category": "product_2",
+        "url": "https://images.unsplash.com/photo-1770331168812-06a793129c16",
+        "alt": "Grooming Accessories"
+      }
+    ],
+    "icons": {
+      "library": "lucide-react-native",
+      "set": [
+        "LayoutDashboard (Dashboard)",
+        "FileText (Reports)",
+        "BarChart2 (Analytics)",
+        "Filter (Filter)",
+        "Download (Export)",
+        "ChevronRight",
+        "User",
+        "Settings",
+        "Plus"
+      ]
+    }
+  },
+  "charts": {
+    "library": "react-native-gifted-charts",
+    "styles": {
+      "bar_color": "#0066FF",
+      "background": "#1A1A1A",
+      "text_color": "#A1A1AA",
+      "grid_color": "#2A2A2A"
+    }
+  },
+  "instructions_to_main_agent": [
+    "CRITICAL: Use React Native primitives (View, Text, TouchableOpacity, Image) ONLY. Do NOT use HTML tags (div, span, p).",
+    "Use 'className' prop with Tailwind classes (NativeWind) for styling.",
+    "Implement the 'Squire Commander' aesthetic: Dark grays (#0D0D0D, #1A1A1A) with Electric Blue (#0066FF) accents.",
+    "Ensure all text is readable against the dark background (use text-white or text-gray-400).",
+    "Use expo-router for navigation. Create a _layout.tsx with tabs for the main app and stack for auth.",
+    "Mock data is acceptable for charts if backend is not ready, but structure it clearly.",
+    "Add data-testid props to all interactive elements for testing."
+  ]
+}
